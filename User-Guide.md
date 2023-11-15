@@ -61,7 +61,7 @@ proxy.socket.port=26001
 second: base url
 ```java
 proxy.enable=true
-proxy.mode=socket
+proxy.mode=http
 chain.llm.openai.baseurl=http://192.168.1.100:8080/
 ```
 
