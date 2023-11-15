@@ -1,5 +1,3 @@
-# User Guide
-
 ## Quick Start
 
 ## Requirements
