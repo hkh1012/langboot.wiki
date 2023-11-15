@@ -4,7 +4,7 @@ Using Langchain's ideas to build SpringBoot AI applications 。
 
 🚩 This project does not involve fine-tuning or training the AI model, and only uses llms as the technical base to implement the relevant functions. Please refer to the relevant official documents for the use of the model。
 
-## requirement of environment  
+## Requirement
 - java17+
 - mysql5.7
 - docker 
