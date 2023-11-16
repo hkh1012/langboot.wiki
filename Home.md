@@ -45,6 +45,10 @@ python .\openai_api.py
 
 5. run Spring Boot Application
 
+```java
+spring.profiles.active=dev
+```
+
 ## Advance configuration
 
 > openai api proxy config
@@ -99,7 +103,7 @@ chain.llm.chatglm.model=chatglm2-6b
 
 >> ERNIE-Bot(文心一言)
 
-if you want to use 文心一言 as the project's large language model,please refer to the configuration below.The optional list includes ernie_bot、ernie_bot4、ernie_bot_turbo
+if you want to use ERNIE-Bot(文心一言) as the project's large language model,please refer to the configuration below.The optional list includes ernie_bot、ernie_bot4、ernie_bot_turbo
 
 ```java
 baidu.appKey=xxxxxxxxxxxxxxxxx                                  #this config is in the application-dev.properties file
