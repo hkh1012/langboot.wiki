@@ -74,7 +74,7 @@ proxy.enable=false
 
 > llms configuration
 
-Now this project surports three types of llm, openai、chatglm2、文心一言.
+Now this project surports three types of llm, openai、chatglm2、ERNIE-Bot(文心一言).
 
 >> openai
 
@@ -97,9 +97,9 @@ chain.llm.chatglm.baseurl=http://127.0.0.1:8000/
 chain.llm.chatglm.model=chatglm2-6b
 ```
 
->> 文心一言
+>> ERNIE-Bot(文心一言)
 
-if you want to use 文心一言 as the project's large language model,please refer to the configuration below.
+if you want to use 文心一言 as the project's large language model,please refer to the configuration below.The optional list includes ernie_bot、ernie_bot4、ernie_bot_turbo
 
 ```java
 baidu.appKey=xxxxxxxxxxxxxxxxx                                  #this config is in the application-dev.properties file
@@ -170,4 +170,4 @@ chain.vector.store.milvus.collection=LocalKnowledge
 
 
 
-## User Case
+## User Case(TODO)
