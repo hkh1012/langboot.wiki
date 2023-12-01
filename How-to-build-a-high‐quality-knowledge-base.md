@@ -1,4 +1,4 @@
-Having high-quality knowledge documents is crucial when constructing an intelligent question answering system based on a local knowledge base using the LLMs. So what kind of knowledge document can be considered a high-quality knowledge document? I believe that a high-quality document library should have the following characteristics: easy retrieval, clear semantics, comprehensive content, Combining overall and specific aspects, concise text etc.
+Having high-quality knowledge documents is crucial when constructing an intelligent question answering system based on a local knowledge base using the LLMs. So what kind of knowledge document can be considered a high-quality knowledge document? I believe that a high-quality document library should have the following characteristics: easy retrieval, clear semantics, comprehensive content, combining overall and specific aspects, concise text etc.
 
 So when building a knowledge base document, we can build it from the following aspects.
 
