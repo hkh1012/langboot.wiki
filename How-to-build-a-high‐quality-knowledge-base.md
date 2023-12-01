@@ -34,7 +34,7 @@ So when building a knowledge base document, we can build it from the following a
 
 ## Prompt engineering
 
-* Write appropriate prompt words according to the requirements of the scene. In scenarios with high accuracy requirements, it is recommended to add prompts to inform the Big Prophet model of the content of the context obtained after referencing vector retrieval, and not to rely on it.
+* Write appropriate prompt words according to the requirements of the scene. In scenarios with high accuracy requirements, it is recommended to add prompts to inform the LLMs of the content of the context obtained after referencing vector retrieval, and not to rely on itself.
 
 * If there are requirements for the format and other information of the output results, it is recommended to add examples in the context information to inform the large model of the output format.
 
