@@ -2,7 +2,7 @@
 It is necessary to distinguish the main language of the scene. If the scene mainly uses Chinese, the English words in the knowledge base need to be translated into Chinese semantics, and the English words should be enclosed in parentheses.
 
 ## Text segmentation method
-It is strongly recommended to use manual and placeholder methods (such as<STOP>) for text segmentation; Automatic segmentation based on the word count of text fragments can easily lead to incomplete semantics of individual segments, resulting in incomplete responses from large models.
+It is strongly recommended to use manual and placeholder methods (such as **STOP**) for text segmentation; Automatic segmentation based on the word count of text fragments can easily lead to incomplete semantics of individual segments, resulting in incomplete responses from large models.
 
 ## Fragment settings
   * Set the correct chunk size, which should not be too small or too large. It is recommended to set the value range between 300 and 500; Merge multiple small paragraphs into one large fragment.
