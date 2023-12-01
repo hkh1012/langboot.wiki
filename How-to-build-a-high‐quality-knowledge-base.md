@@ -6,7 +6,7 @@ So when building a knowledge base document, we can build it from the following a
 
 * Distinguish the main language used in the scene. If the scene mainly uses Chinese, English words in the knowledge base need to be translated into Chinese semantics, and English words should be enclosed in parentheses.
 
-* After distinguishing the main languages used in the scene, use a vector embedding model suitable for that language. It is recommended to use high-quality and high-dimensional embedding vector models, so that a vector fragment can accommodate more features. It is recommended to use OpenAI's `text- embedding-ada-002` (1536 dimensions, suitable for English and Chinese), or Baidu's `bge-target-zh` (1024 dimensions, suitable for Chinese).
+* After distinguishing the main languages used in the scene, use a vector embedding model suitable for that language. It is recommended to use high-quality and high-dimensional embedding vector models, so that a vector fragment can accommodate more features. It is recommended to use OpenAI's `text-embedding-ada-002` (1536 dimensions, suitable for English and Chinese), or Baidu's `bge-target-zh` (1024 dimensions, suitable for Chinese).
 
 ## Text segmentation method
 
