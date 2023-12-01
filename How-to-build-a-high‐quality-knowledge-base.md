@@ -38,4 +38,4 @@ So when building a knowledge base document, we can build it from the following a
 
 * If there are requirements for the format and other information of the output results, it is recommended to add examples in the context information to inform the large model of the output format.
 
-* When searching through local knowledge bases, accuracy is often required in most scenarios, so it is recommended to lower the temperature value to reduce the randomness of the answer content of the big oracle model.
+* When searching through local knowledge bases, accuracy is often required in most scenarios, so it is recommended to lower the temperature value to reduce the randomness of the answer content of the LLMs.
